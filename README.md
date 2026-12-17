@@ -29,10 +29,10 @@ I'm a Computer Science student passionate about problem-solving, software develo
 
 ### 📊 Coding Profiles
 
-- LeetCode: Add your profile link
-- CodeChef: Add your profile link
+- LeetCode:https://leetcode.com/u/_shinewith_tarang/
+- CodeChef: https://www.codechef.com/users/tarang_mittal
 
 ### 🤝 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile
-- GitHub: Tarang807706
+- LinkedIn: https://www.linkedin.com/in/tarang-mittal-6a0bba39b
+- GitHub: https://github.com/Tarang807706
